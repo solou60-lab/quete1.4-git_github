@@ -1,0 +1,56 @@
+h1{
+font-size: 80px;
+text-align: center;
+color: #4B004D
+}
+
+h2 {
+    font-size: 40px; 
+    /* Texte en Aubergine */
+    color:#006651; 
+    text-align: center;
+    font-weight: bold; 
+    
+    /* Bordure de séparation en Vert Mousse */
+    border-bottom: 2px solid #C2D8B9; 
+    padding-bottom: 5px; 
+}
+
+h3 {
+    font-size: 25px; 
+    /* Texte en Aubergine */
+    color:#de7471; 
+    font-style: italic;
+    
+    /* Bordure de séparation en Vert Mousse */
+    border-bottom: 2px solid #C2D8B9; 
+    padding-bottom: 5px; 
+}
+
+p{
+font-size: 20px;
+text-align: left;
+font-family: Helvetica, sans-serif;
+}
+
+body {
+background-color: #C2D8B9;
+}
+
+img {
+    /* 1. Transforme l'image en élément de bloc */
+    display: block; 
+    
+    /* 2. Applique des marges automatiques à gauche et à droite */
+    margin-left: auto;
+    margin-right: auto;
+}
+
+ul {
+    /* Utilise des carrés */
+    list-style-type: square; 
+    color: #4B004D; /* Met les puces dans la couleur Aubergine ! */
+    font-size: 20px;
+    text-align: left;
+    font-family: Helvetica, sans-serif;
+}
